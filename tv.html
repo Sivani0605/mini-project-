@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tv</title>
+  <style>
+header {
+  background-color: darkslateblue;
+  color:white;
+  padding: 15px;
+  text-align: center;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); 
+  gap: 20px;
+  justify-items: center; 
+  margin-top: 30px;
+}
+
+.card {
+  background-color: blanchedalmond;
+  width: 100%; 
+  max-width: 180px; 
+  padding: 15px;
+  text-align: center;
+  border: 3px solid black;
+  border-radius: 10px;
+}
+
+.card img {
+  border: 2px solid black;
+  width: 100%;       
+  height: 150px;    
+  border-radius: 8px;
+}
+
+.cart-btn {
+  background-color: blue; 
+  color: white;
+  padding: 8px 15px; 
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 5px 0;
+}
+
+.buy-btn {
+  background-color: green; 
+  color: white;
+  padding: 8px 15px; 
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 5px 0;
+}
+
+.cart-btn:hover, .buy-btn:hover {
+  background-color: grey;
+}
+
+.footer {
+  text-align: center;
+  padding: 30px;
+  background: darkslateblue;
+  color: white;
+  margin-top: 50px;
+  font-size: 20px;
+}
+
+@media(max-width:1200px){
+  .container{
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media(max-width:800px){
+  .container{
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media(max-width:500px){
+  .container{
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+<body>
+    <header><center><h1>TV</h1></center></header>
+
+<div class="container">
+  <div class="card">
+    <img src="tv1.jpg" alt="Samsung">
+    <h3>Samsung</h3>
+    <p>66,000$</p>
+    <p class="desc">55-inch 4K UHD Smart LED TV with HDR and built-in streaming apps.</p>
+    <button class="cart-btn">Add to Cart</button>
+    <button class="buy-btn">Buy Now</button>
+  </div>
+  
+  <div class="card">
+    <img src="tv2.jpg" alt="sony">
+    <h3>Sony</h3>
+    <p>55,000$</p>
+    <p class="desc">50-inch Full HD Smart TV with X-Reality Pro and voice assistant support.</p>
+    <button class="cart-btn">Add to Cart</button>
+    <button class="buy-btn">Buy Now</button>
+  </div>
+  
+  <div class="card">
+    <img src="tv3.jpg" alt="lg">
+    <h3>LG</h3>
+    <p>53,000$</p>
+    <p class="desc">43-inch Smart TV with AI ThinQ, 4K display, and Dolby Audio experience.</p>
+    <button class="cart-btn">Add to Cart</button>
+    <button class="buy-btn">Buy Now</button>
+  </div>
+  
+  <div class="card">
+    <img src="tv4.jpg" alt="vizio">
+    <h3>Vizio</h3>
+    <p>61,000$</p>
+    <p class="desc">50-inch 4K HDR Smart TV with Chromecast built-in and voice remote.</p>
+    <button class="cart-btn">Add to Cart</button>
+    <button class="buy-btn">Buy Now</button>
+  </div>
+
+   <div class="card">
+    <img src="tv5.jpg" alt="xiaomi">
+    <h3>Xiaomi</h3>
+    <p>69,000$</p>
+    <p class="desc">55-inch Mi TV with 4K HDR, PatchWall OS, and bezel-less sleek design.</p>
+    <button class="cart-btn">Add to Cart</button>
+    <button class="buy-btn">Buy Now</button>
+  </div>
+</div>
+
+<footer class="footer"> 
+  <a href="ne.html"><button>GO BACK</button></a>
+</footer>
